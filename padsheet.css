@@ -1,0 +1,3877 @@
+
+/* ==============================
+   GENERAL SETTINGS
+============================== */
+
+:root {
+    --red: #8b1824;
+    --dark-red: #4c1018;
+    --green: #405b3d;
+    --dark-green: #253c2b;
+    --cream: #f5ead8;
+    --white: #fffaf1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark-green);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+    color: var(--red);
+}
+
+.small-title {
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    color: var(--red);
+    margin-bottom: 15px;
+}
+
+/* ==============================
+   PLAID BACKGROUND
+============================== */
+
+.hero,
+.memories-section,
+.music-section {
+    background-color: #a9a17c;
+
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0px,
+            transparent 24px,
+            rgba(65, 48, 31, 0.25) 25px,
+            rgba(65, 48, 31, 0.25) 29px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 24px,
+            rgba(65, 48, 31, 0.25) 25px,
+            rgba(65, 48, 31, 0.25) 29px
+        );
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
+nav {
+    background: var(--dark-red);
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+    font-family: 'Great Vibes', cursive;
+    font-size: 27px;
+}
+
+.logo span {
+    color: #e9a0a0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e6b7a9;
+}
+
+/* ==============================
+   HERO
+============================== */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+    z-index: 2;
+}
+
+.hero .small-title {
+    color: #ffe5c8;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 75px);
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    display: block;
+    font-family: 'Great Vibes', cursive;
+    color: #f4c9b7;
+    font-weight: 400;
+}
+
+.hero-description {
+    margin: 20px 0 30px;
+    font-size: 13px;
+}
+
+.hero-santa {
+    font-size: 120px;
+    position: absolute;
+    right: 9%;
+    bottom: 35px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero-decoration {
+    position: absolute;
+    top: 40px;
+    left: 10%;
+    font-size: 60px;
+    opacity: 0.6;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.main-btn,
+.red-btn {
+    background: var(--red);
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.main-btn:hover,
+.red-btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   INTRO
+============================== */
+
+.intro {
+    background: var(--white);
+}
+
+.intro h2,
+.gift-section h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.intro > p:not(.script):not(.surprise-text) {
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.surprise-text {
+    margin-top: 25px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 30px;
+    color: var(--red);
+}
+
+/* ==============================
+   GIFT SECTION
+============================== */
+
+.gift-section {
+    background: #e6d6c4;
+}
+
+.gift-section > p:not(.small-title) {
+    font-size: 12px;
+}
+
+.gift-container {
+    margin: 60px auto 25px;
+    width: 180px;
+    height: 180px;
+    cursor: pointer;
+    position: relative;
+}
+
+.gift-box {
+    position: relative;
+    width: 150px;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.gift-body {
+    background: var(--red);
+    width: 150px;
+    height: 110px;
+    position: absolute;
+    top: 55px;
+    box-shadow: 0 12px 20px #0003;
+}
+
+.gift-lid {
+    background: #a72b38;
+    width: 165px;
+    height: 30px;
+    position: absolute;
+    top: 35px;
+    left: -7px;
+    z-index: 2;
+    transition: 0.5s;
+}
+
+.ribbon-vertical {
+    position: absolute;
+    width: 22px;
+    height: 110px;
+    background: #d5ad65;
+    left: 64px;
+}
+
+.ribbon-horizontal {
+    position: absolute;
+    height: 22px;
+    width: 150px;
+    background: #d5ad65;
+    top: 44px;
+}
+
+.bow {
+    position: absolute;
+    z-index: 3;
+    top: -15px;
+    left: 55px;
+    font-size: 45px;
+}
+
+.gift-box.opened .gift-lid {
+    transform: translate(-15px, -65px) rotate(-15deg);
+}
+
+.gift-message {
+    display: none;
+    background: var(--white);
+    padding: 30px;
+    max-width: 400px;
+    margin: 20px auto;
+    border: 2px dashed var(--red);
+    animation: appear 0.5s ease;
+}
+
+.gift-message.show {
+    display: block;
+    animation: appear 0.6s ease;
+}
+
+.gift-message h3 {
+    color: var(--red);
+    margin-bottom: 10px;
+}
+
+.gift-message p {
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ==============================
+   MEMORIES
+============================== */
+
+.memories-section {
+    color: white;
+}
+
+.memories-section .script {
+    color: white;
+}
+
+.section-description {
+    font-size: 12px;
+    margin: 15px 0 35px;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.memory-card {
+    background: var(--white);
+    color: var(--dark-green);
+    padding: 12px;
+    box-shadow: 0 8px 20px #0003;
+    transform: rotate(-2deg);
+    transition: 0.3s;
+}
+
+.memory-card:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.memory-card:hover {
+    transform: rotate(0) scale(1.04);
+}
+
+.memory-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.memory-card p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+/* ==============================
+   LETTER
+============================== */
+
+.letter-section {
+    background: var(--dark-green);
+    padding: 100px 15%;
+}
+
+.letter-card {
+    background: #f8eddf;
+    padding: 45px;
+    max-width: 650px;
+    margin: auto;
+    box-shadow: 0 15px 40px #0004;
+    border: 8px double #d3b98f;
+}
+
+.letter-decoration {
+    color: var(--red);
+    margin-bottom: 20px;
+}
+
+.letter-card h2 {
+    color: var(--red);
+    margin: 15px 0 25px;
+}
+
+.letter-content {
+    text-align: left;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.letter-content p {
+    margin-bottom: 18px;
+}
+
+.letter-signature {
+    font-family: 'Great Vibes', cursive;
+    color: var(--red);
+    font-size: 25px;
+}
+
+
+/* =====================================
+   OUR CHRISTMAS SONG
+===================================== */
+
+.music-section {
+    padding: 100px 20px;
+    background: #f5e6cd;
+    background-image:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 75px,
+            rgba(255,255,255,0.13) 76px,
+            transparent 80px
+        );
+}
+
+.christmas-song-card {
+    max-width: 670px;
+    margin: auto;
+    padding: 45px 35px;
+    border-radius: 35px;
+    background: #fff3df;
+    box-shadow: 0 15px 40px rgba(75, 39, 24, 0.18);
+}
+
+/* HEADING */
+
+.song-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.song-heading h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(42px, 8vw, 65px);
+    font-weight: 400;
+    color: #641522;
+    margin-bottom: 5px;
+}
+
+.song-heading p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #3f2924;
+}
+
+/* YOUTUBE VIDEO COVER */
+
+.song-video {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    padding: 7px;
+    background: #790d22;
+    margin-bottom: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.song-video img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+.song-video:hover img {
+    transform: scale(1.04);
+    filter: brightness(0.8);
+}
+
+.youtube-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 75px;
+    height: 52px;
+    border-radius: 15px;
+    background: #ff0033;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    transition: 0.3s ease;
+}
+
+.song-video:hover .youtube-play {
+    background: #cc0029;
+    transform: translate(-50%, -50%) scale(1.12);
+}
+
+/* MESSAGE PANEL */
+
+.song-message-panel {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    background: #790d22;
+    color: #fff3df;
+}
+
+/* VINYL RECORD */
+
+.vinyl-container {
+    position: relative;
+    width: 230px;
+    min-width: 230px;
+    height: 230px;
+    display: grid;
+    place-items: center;
+    background: #690a1d;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.vinyl-record {
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    background:
+        repeating-radial-gradient(
+            circle,
+            #171313 0px,
+            #292222 2px,
+            #111 4px,
+            #242020 5px
+        );
+    border: 5px solid #302323;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 8px 20px #0005;
+
+    /* ALWAYS SPIN */
+    animation: vinyl-spin 4s linear infinite;
+    will-change: transform;
+}
+
+.vinyl-center {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #a52a35;
+    color: #ffe5c6;
+    font-size: 27px;
+    border: 5px solid #d5aa77;
+}
+
+.vinyl-arm {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    width: 9px;
+    height: 90px;
+    background: #f7e5c9;
+    border-radius: 10px;
+    transform: rotate(25deg);
+    transform-origin: top center;
+}
+
+.vinyl-arm::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: -4px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #f7e5c9;
+}
+
+@keyframes vinyl-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* PERSONAL MESSAGE */
+
+.song-message {
+    flex: 1;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    line-height: 1.9;
+    text-align: center;
+}
+
+.song-message p {
+    margin-bottom: 20px;
+}
+
+.song-message p:last-child {
+    margin-bottom: 0;
+}
+
+/* RETURN HOME */
+
+.return-home-btn {
+    display: block;
+    width: fit-content;
+    margin: 25px auto 0;
+    padding: 12px 40px;
+    background: #850d25;
+    color: #fff3df;
+    text-decoration: none;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 4px;
+    transition: 0.3s;
+}
+
+.return-home-btn:hover {
+    background: #a32238;
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .music-section {
+        padding: 65px 15px;
+    }
+
+    .christmas-song-card {
+        padding: 30px 18px;
+        border-radius: 25px;
+    }
+
+    .song-heading p {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .song-message-panel {
+        flex-direction: column;
+        padding: 18px;
+        gap: 20px;
+    }
+
+    .vinyl-container {
+        width: 100%;
+        max-width: 230px;
+        min-width: unset;
+    }
+
+    .song-message {
+        font-size: 11px;
+    }
+
+    .return-home-btn {
+        font-size: 10px;
+        padding: 12px 30px;
+    }
+
+}
+
+
+/* ==============================
+   FINAL SECTION
+============================== */
+
+.final-section {
+    background: var(--red);
+    color: white;
+}
+
+.final-section .script {
+    color: #f4c9b7;
+}
+
+.final-content h1 {
+    font-size: clamp(30px, 5vw, 55px);
+    margin: 20px 0;
+}
+
+.final-content > p:not(.script) {
+    font-size: 12px;
+    line-height: 2;
+}
+
+.final-decoration {
+    font-size: 45px;
+    margin: 35px 0;
+}
+
+#final-message {
+    margin-top: 25px;
+    color: #ffe6c9;
+    font-family: 'Great Vibes', cursive;
+    font-size: 30px;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background: var(--dark-red);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 10px;
+}
+
+/* ==============================
+   ANIMATION
+============================== */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 75px 6%;
+    }
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 520px;
+    }
+
+    .hero-santa {
+        font-size: 85px;
+        right: 5%;
+        bottom: 20px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .memory-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .memory-card img {
+        height: 140px;
+    }
+
+    .memory-card p {
+        font-size: 17px;
+    }
+
+    .letter-section {
+        padding: 70px 6%;
+    }
+
+    .letter-card {
+        padding: 25px 20px;
+    }
+
+}
+
+/* =====================================
+   ANIMATED CHRISTMAS BACKGROUND
+===================================== */
+
+body {
+    position: relative;
+    background-color: #b5b296;
+}
+
+/* VINTAGE CHRISTMAS PLAID */
+
+.christmas-background {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+
+    background-color: #b5b296;
+
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0px,
+            transparent 28px,
+            rgba(65, 48, 35, 0.22) 29px,
+            rgba(65, 48, 35, 0.22) 34px,
+            transparent 35px,
+            transparent 58px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 28px,
+            rgba(65, 48, 35, 0.22) 29px,
+            rgba(65, 48, 35, 0.22) 34px,
+            transparent 35px,
+            transparent 58px
+        ),
+        repeating-linear-gradient(
+            0deg,
+            transparent 0px,
+            transparent 115px,
+            rgba(255, 255, 255, 0.15) 116px,
+            rgba(255, 255, 255, 0.15) 145px
+        );
+
+    background-size: 100% 100%;
+}
+
+/* SOFT DARK OVERLAY */
+
+.christmas-background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle,
+            transparent 20%,
+            rgba(30, 30, 20, 0.15) 100%
+        );
+}
+
+/* =====================================
+   SNOW CANVAS
+===================================== */
+
+#snow-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 50;
+}
+
+/* =====================================
+   FLOATING DECORATIONS
+===================================== */
+
+.floating-decorations {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.floating-decorations span {
+    position: absolute;
+    color: rgba(255, 255, 255, 0.65);
+    animation: floatDecoration linear infinite;
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
+}
+
+.floating-decorations span:nth-child(1) {
+    left: 8%;
+    top: 20%;
+    font-size: 25px;
+    animation-duration: 9s;
+}
+
+.floating-decorations span:nth-child(2) {
+    left: 85%;
+    top: 15%;
+    font-size: 18px;
+    animation-duration: 12s;
+}
+
+.floating-decorations span:nth-child(3) {
+    left: 75%;
+    top: 65%;
+    font-size: 30px;
+    animation-duration: 11s;
+}
+
+.floating-decorations span:nth-child(4) {
+    left: 15%;
+    top: 75%;
+    font-size: 20px;
+    animation-duration: 14s;
+}
+
+.floating-decorations span:nth-child(5) {
+    left: 50%;
+    top: 45%;
+    font-size: 24px;
+    animation-duration: 10s;
+}
+
+.floating-decorations span:nth-child(6) {
+    left: 92%;
+    top: 85%;
+    font-size: 20px;
+    animation-duration: 13s;
+}
+
+@keyframes floatDecoration {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.2;
+    }
+
+    50% {
+        opacity: 0.9;
+        transform: translateY(-35px) rotate(180deg);
+    }
+
+    100% {
+        transform: translateY(0) rotate(360deg);
+        opacity: 0.2;
+    }
+}
+
+/* =====================================
+   REDUCE ANIMATIONS ON SMALL DEVICES
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .floating-decorations span {
+        animation: none;
+    }
+}
+
+
+/* =================================
+   CHRISTMAS TREE PHOTO COLLAGE
+================================= */
+
+.christmas-tree {
+    width: 100%;
+    max-width: 650px;
+    margin: 65px auto 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding: 25px 10px;
+}
+
+/* STAR */
+
+.tree-star {
+    color: #e9c66c;
+    font-size: 48px;
+    margin-bottom: 12px;
+    animation: starGlow 2s infinite alternate;
+}
+
+@keyframes starGlow {
+    from {
+        transform: scale(1);
+        text-shadow: 0 0 5px #e9c66c;
+    }
+
+    to {
+        transform: scale(1.2);
+        text-shadow: 0 0 25px #ffe8a0;
+    }
+}
+
+/* PHOTO ROWS */
+
+.photo-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: -8px;
+    position: relative;
+}
+
+.row-one {
+    z-index: 4;
+}
+
+.row-two {
+    z-index: 3;
+    gap: 12px;
+}
+
+.row-three {
+    z-index: 2;
+    gap: 10px;
+}
+
+.row-four {
+    z-index: 1;
+    gap: 12px;
+}
+
+/* POLAROID PHOTOS */
+
+.tree-photo {
+    background: #fffaf1;
+    padding: 8px 8px 20px;
+    width: 125px;
+    height: 140px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+.tree-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ROTATIONS */
+
+.row-one .tree-photo {
+    transform: rotate(-4deg);
+}
+
+.row-two .tree-photo:first-child {
+    transform: rotate(-8deg);
+}
+
+.row-two .tree-photo:last-child {
+    transform: rotate(7deg);
+}
+
+.row-three .tree-photo:first-child {
+    transform: rotate(-9deg);
+}
+
+.row-three .tree-photo:nth-child(2) {
+    transform: rotate(2deg);
+}
+
+.row-three .tree-photo:last-child {
+    transform: rotate(8deg);
+}
+
+.row-four .tree-photo:first-child {
+    transform: rotate(-7deg);
+}
+
+.row-four .tree-photo:last-child {
+    transform: rotate(7deg);
+}
+
+/* HOVER */
+
+.tree-photo:hover {
+    transform: rotate(0deg) scale(1.12) !important;
+    z-index: 10;
+}
+
+/* TREE TRUNK */
+
+.tree-trunk {
+    width: 65px;
+    height: 45px;
+    background: #70351f;
+    border: 5px solid #e5c18a;
+    margin-top: 5px;
+}
+
+/* CAPTION */
+
+.tree-caption {
+    color: #fff4db;
+    font-family: 'Great Vibes', cursive;
+    font-size: 27px;
+    margin-top: 25px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .tree-photo {
+        width: 85px;
+        height: 100px;
+        padding: 5px 5px 15px;
+    }
+
+    .row-two,
+    .row-three,
+    .row-four {
+        gap: 5px;
+    }
+
+    .tree-star {
+        font-size: 38px;
+    }
+
+    .tree-caption {
+        font-size: 23px;
+    }
+}
+
+/* =====================================
+   CHRISTMAS ENVELOPE INTRO
+===================================== */
+
+body.envelope-locked {
+    overflow: hidden;
+}
+
+.envelope-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+
+    background:
+        radial-gradient(circle at center, rgba(255,255,255,0.12), transparent 60%),
+        #253c2b;
+
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 1s ease, visibility 1s ease;
+}
+
+.envelope-overlay.closing {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.envelope-intro {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    color: white;
+}
+
+.envelope-top-text {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #e8d4ad;
+    margin-bottom: 18px;
+}
+
+.envelope-heading {
+    font-size: clamp(30px, 6vw, 48px);
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.envelope-heading span {
+    display: block;
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.25em;
+    font-weight: 400;
+    color: #e9c6a9;
+}
+
+.envelope-description {
+    font-size: 12px;
+    color: #f5ead8;
+    margin-bottom: 50px;
+}
+
+/* ENVELOPE */
+
+.envelope {
+    position: relative;
+    width: 280px;
+    height: 180px;
+    margin: 0 auto 35px;
+    perspective: 900px;
+    filter: drop-shadow(0 15px 20px rgba(0,0,0,0.3));
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #e8c9a5;
+    border-radius: 5px;
+    z-index: 1;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    background: #c58b70;
+    clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+    border-radius: 5px;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+    background: #e8bda0;
+    clip-path: polygon(0 0, 100% 0, 50% 58%);
+    transform-origin: top center;
+    transition: transform 0.8s ease;
+    backface-visibility: hidden;
+}
+
+.envelope-letter {
+    position: absolute;
+    z-index: 2;
+    left: 10%;
+    bottom: 10px;
+    width: 80%;
+    height: 145px;
+    padding: 20px 10px;
+    background: #fffaf1;
+    color: #8b1824;
+    font-family: 'Great Vibes', cursive;
+    font-size: 25px;
+    transition: transform 1s ease 0.5s;
+}
+
+.envelope-letter p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    margin-top: 12px;
+    color: #405b3d;
+}
+
+.envelope-seal {
+    position: absolute;
+    z-index: 6;
+    top: 75px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #8b1824;
+    color: #f5d7a6;
+    border: 2px solid #d5ad65;
+    font-size: 22px;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* OPEN ANIMATION */
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.envelope.open .envelope-letter {
+    transform: translateY(-115px);
+    z-index: 6;
+}
+
+.envelope.open .envelope-seal {
+    opacity: 0;
+    transform: translateX(-50%) scale(0);
+}
+
+/* BUTTON */
+
+.envelope-open-btn {
+    border: 1px solid #e9c6a9;
+    background: #8b1824;
+    color: white;
+    border-radius: 30px;
+    padding: 14px 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.envelope-open-btn:hover {
+    background: #a72b38;
+    transform: translateY(-3px);
+}
+
+.envelope-footer {
+    margin-top: 28px;
+    font-family: 'Great Vibes', cursive;
+    color: #e9c6a9;
+    font-size: 23px;
+}
+
+/* DISABLE BUTTON AFTER CLICK */
+
+.envelope-open-btn:disabled {
+    opacity: 0.6;
+    cursor: default;
+    transform: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .envelope {
+        width: 250px;
+        height: 160px;
+    }
+
+    .envelope-letter {
+        height: 130px;
+    }
+
+    .envelope.open .envelope-letter {
+        transform: translateY(-100px);
+    }
+
+    .envelope-description {
+        margin-bottom: 45px;
+    }
+}
+
+/* =====================================
+   CHRISTMAS COUPONS
+===================================== */
+
+.coupon-section[hidden] {
+    display: none !important;
+}
+
+.coupon-section {
+    min-height: 100vh;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5ead8;
+    background-image:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0px,
+            transparent 75px,
+            rgba(255,255,255,0.18) 76px,
+            transparent 80px
+        );
+    animation: couponFadeIn 0.8s ease both;
+}
+
+@keyframes couponFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.coupon-card {
+    width: 100%;
+    max-width: 680px;
+    padding: 55px 45px;
+    background: #f8e9d2;
+    border: 1px solid #ead5b8;
+    border-radius: 35px;
+    box-shadow: 0 12px 35px rgba(75, 35, 25, 0.18);
+}
+
+.coupon-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.coupon-heading h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(42px, 7vw, 60px);
+    font-weight: 400;
+    color: #4c1018;
+    margin-bottom: 8px;
+}
+
+.coupon-heading p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #4c1018;
+}
+
+/* COUPON TICKETS */
+
+.coupon-ticket {
+    display: flex;
+    min-height: 150px;
+    border: 3px solid #4c1018;
+    border-radius: 22px;
+    margin-bottom: 18px;
+    overflow: hidden;
+    background: #f8e5cd;
+    position: relative;
+}
+
+/* TICKET CUTOUTS */
+
+.coupon-ticket::before,
+.coupon-ticket::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #f5ead8;
+    border: 3px solid #4c1018;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.coupon-ticket::before {
+    left: -16px;
+}
+
+.coupon-ticket::after {
+    right: -16px;
+}
+
+/* BARCODE SIDE */
+
+.coupon-barcode {
+    width: 135px;
+    min-width: 135px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    border-right: 2px dashed #4c1018;
+}
+
+.barcode-lines {
+    width: 52px;
+    height: 105px;
+    background: repeating-linear-gradient(
+        to bottom,
+        #4c1018 0px,
+        #4c1018 2px,
+        transparent 2px,
+        transparent 4px,
+        #4c1018 4px,
+        #4c1018 5px,
+        transparent 5px,
+        transparent 8px
+    );
+}
+
+.coupon-barcode span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-family: 'Poppins', sans-serif;
+    font-size: 7px;
+    letter-spacing: 2px;
+    color: #4c1018;
+    margin-top: 8px;
+}
+
+/* COUPON TEXT */
+
+.coupon-details {
+    flex: 1;
+    padding: 18px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.coupon-heart {
+    font-size: 30px;
+    color: #8b1824;
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.coupon-details h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(19px, 3vw, 27px);
+    font-style: italic;
+    font-weight: 500;
+    color: #4c1018;
+    margin-bottom: 4px;
+}
+
+.coupon-details p {
+    font-family: 'Playfair Display', serif;
+    font-size: 12px;
+    font-style: italic;
+    color: #4c1018;
+    margin-bottom: 10px;
+}
+
+.coupon-validity {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    font-style: italic;
+    color: #4c1018;
+    background: rgba(255,255,255,0.45);
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+/* RETURN HOME BUTTON */
+
+.coupon-return-btn {
+    display: block;
+    width: 260px;
+    max-width: 100%;
+    margin: 35px auto 0;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #790d22;
+    color: #fffaf1;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.coupon-return-btn:hover {
+    background: #4c1018;
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .coupon-section {
+        padding: 45px 15px;
+        min-height: 100vh;
+    }
+
+    .coupon-card {
+        padding: 35px 18px;
+        border-radius: 25px;
+    }
+
+    .coupon-heading {
+        margin-bottom: 25px;
+    }
+
+    .coupon-heading p {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .coupon-ticket {
+        min-height: 125px;
+        border-radius: 17px;
+        margin-bottom: 15px;
+    }
+
+    .coupon-barcode {
+        width: 85px;
+        min-width: 85px;
+        padding: 10px;
+    }
+
+    .barcode-lines {
+        width: 42px;
+        height: 85px;
+    }
+
+    .coupon-details {
+        padding: 12px 8px;
+    }
+
+    .coupon-heart {
+        font-size: 24px;
+    }
+
+    .coupon-details h3 {
+        font-size: 19px;
+    }
+
+    .coupon-details p {
+        font-size: 10px;
+    }
+
+    .coupon-validity {
+        font-size: 9px;
+        padding: 4px 8px;
+    }
+
+    .coupon-return-btn {
+        width: 230px;
+        font-size: 12px;
+    }
+}
+/* =====================================
+   FUNNY CHRISTMAS MEME INTRO
+===================================== */
+
+body.meme-locked {
+    overflow: hidden;
+}
+
+/* OVERLAY */
+
+.meme-intro-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 100000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(139, 24, 36, 0.9),
+            rgba(37, 60, 43, 1)
+        );
+
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+.meme-intro-overlay.closing {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* MAIN CARD */
+
+.meme-intro-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 30px 25px;
+    text-align: center;
+
+    background: #fffaf1;
+    border: 5px solid #d5ad65;
+    border-radius: 22px;
+
+    box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+
+    animation: memeCardAppear 0.6s ease;
+}
+
+@keyframes memeCardAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.8) rotate(-3deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+/* TOP LABEL */
+
+.meme-top-label {
+    color: #8b1824;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+/* GIF */
+
+.meme-gif {
+    display: block;
+    width: 100%;
+    max-width: 290px;
+    height: 220px;
+    object-fit: contain;
+    margin: 0 auto 20px;
+
+    border-radius: 15px;
+    background: #f5ead8;
+}
+
+/* SCREENS */
+
+.meme-screen {
+    display: none;
+}
+
+.meme-screen.active {
+    display: block;
+    animation: memeScreenAppear 0.5s ease;
+}
+
+@keyframes memeScreenAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* TEXT */
+
+.meme-screen h1,
+.meme-screen h2 {
+    color: #8b1824;
+    margin-bottom: 12px;
+    font-family: 'Playfair Display', serif;
+}
+
+.meme-screen h1 {
+    font-size: 34px;
+}
+
+.meme-screen h2 {
+    font-size: 27px;
+}
+
+.meme-question {
+    color: #253c2b;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.9;
+    margin: 15px auto 25px;
+}
+
+/* BUTTONS */
+
+.meme-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.meme-buttons button,
+.meme-continue {
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#memeYes,
+#memeNoYes,
+.meme-continue {
+    background: #8b1824;
+    color: white;
+}
+
+#memeNo,
+#memeStillNo {
+    background: #405b3d;
+    color: white;
+}
+
+.meme-buttons button:hover,
+.meme-continue:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.18);
+}
+
+.meme-continue {
+    margin-top: 5px;
+    background: #8b1824;
+}
+
+/* FOOTER */
+
+.meme-footer {
+    margin-top: 25px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 21px;
+    color: #405b3d;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .meme-intro-card {
+        padding: 25px 17px;
+        border-width: 4px;
+    }
+
+    .meme-gif {
+        height: 190px;
+        max-width: 260px;
+    }
+
+    .meme-screen h1 {
+        font-size: 29px;
+    }
+
+    .meme-screen h2 {
+        font-size: 24px;
+    }
+
+    .meme-question {
+        font-size: 12px;
+    }
+
+    .meme-buttons button,
+    .meme-continue {
+        padding: 12px 20px;
+        font-size: 10px;
+    }
+
+}
+body.meme-locked #envelopeOverlay {
+    display: none;
+}
+
+/* =============================================
+   PREMIUM CHRISTMAS ANIMATION UPGRADE
+   ADDITIONAL EFFECTS ONLY
+============================================= */
+
+/* 1. GLOBAL SMOOTH TRANSITIONS */
+
+a,
+button,
+img,
+.memory-card,
+.tree-photo,
+.coupon-ticket,
+.letter-card,
+.christmas-song-card,
+.gift-box,
+.logo {
+    transition:
+        transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.4s ease,
+        filter 0.4s ease,
+        opacity 0.4s ease;
+}
+
+
+/* 2. PAGE ENTRANCE */
+
+@keyframes pageEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: pageEntrance 1.2s ease both;
+}
+
+.hero-decoration {
+    animation:
+        pageEntrance 1.2s ease both,
+        decorationFloat 5s ease-in-out infinite;
+}
+
+@keyframes decorationFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+}
+
+
+/* 3. NAVIGATION ANIMATIONS */
+
+nav {
+    animation: navEntrance 0.8s ease both;
+}
+
+@keyframes navEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.logo:hover {
+    transform: scale(1.08);
+    text-shadow: 0 0 12px rgba(255, 255, 255, 0.5);
+}
+
+.nav-links a {
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #e9a0a0;
+    transition: width 0.35s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* 4. BUTTON MICRO-INTERACTIONS */
+
+.main-btn:hover,
+.red-btn:hover,
+.envelope-open-btn:hover,
+.coupon-return-btn:hover,
+.return-home-btn:hover {
+    box-shadow: 0 10px 25px rgba(76, 16, 24, 0.25);
+}
+
+.main-btn:active,
+.red-btn:active,
+button:active {
+    transform: scale(0.96);
+}
+
+
+/* 5. SECTION HEADING EFFECTS */
+
+section h2,
+.section-description,
+.small-title {
+    transition: letter-spacing 0.4s ease;
+}
+
+section h2:hover {
+    letter-spacing: 1px;
+}
+
+
+/* 6. INTRO TEXT */
+
+.intro .script {
+    animation: scriptReveal 1.2s ease both;
+}
+
+@keyframes scriptReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+.surprise-text {
+    animation: softGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes softGlow {
+    from {
+        text-shadow: 0 0 0 transparent;
+    }
+
+    to {
+        text-shadow: 0 0 12px rgba(139, 24, 36, 0.25);
+    }
+}
+
+
+/* 7. GIFT BOX INTERACTION */
+
+.gift-container:hover .gift-box {
+    transform: translateY(-8px) scale(1.04);
+}
+
+.gift-container:hover .bow {
+    animation: bowWiggle 0.6s ease-in-out;
+}
+
+@keyframes bowWiggle {
+    0%, 100% {
+        transform: rotate(0);
+    }
+
+    25% {
+        transform: rotate(-12deg);
+    }
+
+    75% {
+        transform: rotate(12deg);
+    }
+}
+
+.gift-box.opened {
+    animation: giftReveal 0.8s ease;
+}
+
+@keyframes giftReveal {
+    0% {
+        transform: scale(1);
+    }
+
+    40% {
+        transform: scale(1.1);
+    }
+
+    70% {
+        transform: scale(0.96);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* 8. MEMORY PHOTO EFFECTS */
+
+.memory-card {
+    animation: memoryFloat 5s ease-in-out infinite;
+}
+
+.memory-card:nth-child(even) {
+    animation-delay: 1s;
+}
+
+@keyframes memoryFloat {
+    0%, 100% {
+        margin-top: 0;
+    }
+
+    50% {
+        margin-top: -7px;
+    }
+}
+
+.memory-card img {
+    transition:
+        transform 0.6s ease,
+        filter 0.6s ease;
+}
+
+.memory-card:hover img {
+    transform: scale(1.04);
+    filter: brightness(1.08);
+}
+
+.memory-card:hover {
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+
+/* 9. CHRISTMAS TREE PHOTOS */
+
+.tree-photo {
+    animation: treePhotoAppear 0.9s ease both;
+}
+
+.row-one .tree-photo {
+    animation-delay: 0.1s;
+}
+
+.row-two .tree-photo {
+    animation-delay: 0.25s;
+}
+
+.row-three .tree-photo {
+    animation-delay: 0.4s;
+}
+
+.row-four .tree-photo {
+    animation-delay: 0.55s;
+}
+
+@keyframes treePhotoAppear {
+    from {
+        opacity: 0;
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        filter: blur(0);
+    }
+}
+
+.tree-photo:hover {
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.tree-star {
+    animation:
+        starGlow 2s infinite alternate,
+        starTwinkle 3s ease-in-out infinite;
+}
+
+@keyframes starTwinkle {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.65;
+    }
+}
+
+
+/* 10. LETTER EFFECTS */
+
+.letter-card {
+    transition:
+        transform 0.6s ease,
+        box-shadow 0.6s ease;
+}
+
+.letter-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+}
+
+.letter-decoration {
+    animation: letterHeart 2s ease-in-out infinite;
+}
+
+@keyframes letterHeart {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+
+/* 11. MUSIC PLAYER DETAILS */
+
+.song-heading h2 {
+    animation: musicTitleGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes musicTitleGlow {
+    from {
+        text-shadow: 0 0 0 transparent;
+    }
+
+    to {
+        text-shadow: 0 0 15px rgba(139, 24, 36, 0.2);
+    }
+}
+
+.vinyl-container:hover .vinyl-record {
+    animation-duration: 1.5s;
+}
+
+.song-video:hover {
+    box-shadow: 0 12px 25px rgba(76, 16, 24, 0.3);
+}
+
+
+/* 12. COUPON TICKET INTERACTION */
+
+.coupon-ticket {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.coupon-ticket:hover {
+    transform: translateX(7px);
+    box-shadow: 0 10px 25px rgba(76, 16, 24, 0.18);
+}
+
+.coupon-heart {
+    animation: couponHeartBeat 2.5s ease-in-out infinite;
+}
+
+@keyframes couponHeartBeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.15);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.1);
+    }
+}
+
+
+/* 13. FINAL SECTION */
+
+.final-decoration {
+    animation: finalDecorationFloat 4s ease-in-out infinite;
+}
+
+@keyframes finalDecorationFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(3deg);
+    }
+}
+
+#final-message {
+    animation: finalMessageReveal 1.2s ease both;
+}
+
+@keyframes finalMessageReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+        filter: blur(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+
+/* 14. ENVELOPE DETAILS */
+
+.envelope-intro {
+    animation: envelopeIntroReveal 1s ease both;
+}
+
+@keyframes envelopeIntroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.envelope:not(.open) {
+    animation: envelopeFloat 3s ease-in-out infinite;
+}
+
+@keyframes envelopeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+.envelope-seal {
+    animation: sealGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes sealGlow {
+    from {
+        box-shadow: 0 0 0 rgba(213, 173, 101, 0);
+    }
+
+    to {
+        box-shadow: 0 0 18px rgba(213, 173, 101, 0.65);
+    }
+}
+
+
+/* 15. MEME INTRO DETAILS */
+
+.meme-intro-card {
+    animation:
+        memeCardAppear 0.6s ease,
+        memeCardFloat 4s ease-in-out infinite;
+}
+
+@keyframes memeCardFloat {
+    0%, 100% {
+        margin-top: 0;
+    }
+
+    50% {
+        margin-top: -6px;
+    }
+}
+
+.meme-gif {
+    transition: transform 0.4s ease;
+}
+
+.meme-gif:hover {
+    transform: scale(1.04) rotate(-1deg);
+}
+
+
+/* 16. FLOATING CHRISTMAS DECORATIONS */
+
+.floating-decorations span {
+    will-change: transform, opacity;
+    transition: text-shadow 0.4s ease;
+}
+
+
+/* 17. SCROLL REVEAL
+   Uses modern CSS view timelines.
+   Supported browsers animate as elements enter view.
+*/
+
+@supports (animation-timeline: view()) {
+
+    .intro,
+    .gift-section,
+    .memories-section,
+    .letter-section,
+    .music-section,
+    .final-section {
+        animation: scrollSectionReveal linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 30%;
+    }
+
+    @keyframes scrollSectionReveal {
+        from {
+            opacity: 0.45;
+            transform: translateY(35px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+}
+
+
+/* 18. ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+
+/* 19. MOBILE PERFORMANCE */
+
+@media (max-width: 600px) {
+
+    .memory-card {
+        animation-duration: 7s;
+    }
+
+    .tree-photo:hover {
+        transform: scale(1.04) !important;
+    }
+
+    .coupon-ticket:hover {
+        transform: translateY(-3px);
+    }
+
+}
+/* =====================================
+   TEXT & HEADER ENTRANCE ANIMATIONS
+===================================== */
+
+/* Main headings */
+h1, h2, h3,
+.section-title,
+.hero h1,
+.intro h2,
+.memories-section h2,
+.music-section h2 {
+    animation: textSlideIn 1s ease both;
+}
+
+/* Paragraphs and descriptions */
+p,
+.hero p,
+.intro p,
+.section-description {
+    animation: textFadeUp 1.2s ease both;
+    animation-delay: 0.15s;
+}
+
+/* Small labels and subtitles */
+small,
+.subtitle,
+.section-subtitle,
+.hero-subtitle {
+    animation: textFadeUp 1s ease both;
+    animation-delay: 0.25s;
+}
+
+/* Special script-style headings */
+.script,
+.hero .script {
+    animation: scriptReveal 1.5s ease both;
+    animation-delay: 0.2s;
+}
+
+/* Navigation text */
+.nav-links a,
+.logo {
+    animation: navFadeIn 0.8s ease both;
+}
+
+/* Buttons */
+button,
+.btn {
+    animation: textFadeUp 1s ease both;
+    animation-delay: 0.3s;
+}
+
+/* =====================================
+   KEYFRAMES
+===================================== */
+
+@keyframes textSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+@keyframes textFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scriptReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+        filter: blur(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+@keyframes navFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   STAGGERED HEADER ANIMATIONS
+===================================== */
+
+.nav-links a:nth-child(1) { animation-delay: 0.1s; }
+.nav-links a:nth-child(2) { animation-delay: 0.2s; }
+.nav-links a:nth-child(3) { animation-delay: 0.3s; }
+.nav-links a:nth-child(4) { animation-delay: 0.4s; }
+.nav-links a:nth-child(5) { animation-delay: 0.5s; }
+
+/* =====================================
+   TEXT HOVER EFFECTS
+===================================== */
+
+h1, h2, h3,
+.section-title {
+    transition: text-shadow 0.4s ease, transform 0.4s ease;
+}
+
+h1:hover, h2:hover, h3:hover,
+.section-title:hover {
+    text-shadow: 0 5px 20px rgba(139, 24, 36, 0.2);
+}
+
+/* =====================================
+   REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    h1, h2, h3, p,
+    .section-title,
+    .section-subtitle,
+    .nav-links a,
+    .logo,
+    button,
+    .btn,
+    .script {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* =============================================
+   REALISTIC 3D CHRISTMAS ELEMENTS
+============================================= */
+
+/* =============================================
+   1. 3D VINYL RECORD
+============================================= */
+
+.vinyl-container {
+    perspective: 1000px;
+    perspective-origin: center;
+    background:
+        radial-gradient(circle at 30% 20%, #8e2637, #690a1d 75%);
+    box-shadow:
+        inset 0 5px 15px rgba(255,255,255,0.08),
+        inset 0 -8px 15px rgba(0,0,0,0.25),
+        0 15px 25px rgba(0,0,0,0.25);
+}
+
+.vinyl-record {
+    position: relative;
+    transform-style: preserve-3d;
+    transform: rotateX(12deg) rotateY(-10deg);
+
+    background:
+        radial-gradient(circle,
+            transparent 0 17%,
+            rgba(255,255,255,0.08) 18%,
+            transparent 19% 30%,
+            rgba(255,255,255,0.07) 31%,
+            transparent 32%),
+        repeating-radial-gradient(
+            circle,
+            #090909 0px,
+            #292525 1px,
+            #111 3px,
+            #333 4px,
+            #101010 6px
+        );
+
+    border: 5px solid #353030;
+
+    box-shadow:
+        0 4px 0 #080808,
+        0 8px 0 #181414,
+        0 15px 25px rgba(0,0,0,0.5),
+        inset 0 2px 8px rgba(255,255,255,0.15);
+
+    animation: vinyl-spin 4s linear infinite;
+}
+
+/* Glossy vinyl reflection */
+
+.vinyl-record::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background:
+        linear-gradient(
+            125deg,
+            rgba(255,255,255,0.25),
+            transparent 20% 55%,
+            rgba(255,255,255,0.08) 70%,
+            transparent 85%
+        );
+    pointer-events: none;
+}
+
+/* Outer raised edge */
+
+.vinyl-record::after {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.13);
+    box-shadow:
+        inset 0 0 8px rgba(255,255,255,0.12),
+        0 0 5px rgba(0,0,0,0.5);
+    pointer-events: none;
+}
+
+.vinyl-center {
+    position: relative;
+    z-index: 2;
+
+    background:
+        radial-gradient(
+            circle at 30% 25%,
+            #d75a60,
+            #a52a35 55%,
+            #641522
+        );
+
+    border: 5px solid #e3bd80;
+
+    box-shadow:
+        0 3px 0 #75401f,
+        0 5px 10px rgba(0,0,0,0.5),
+        inset 0 3px 5px rgba(255,255,255,0.35);
+
+    transform: translateZ(8px);
+}
+
+/* Vinyl rotation */
+
+@keyframes vinyl-spin {
+    from {
+        transform: rotateX(12deg) rotateY(-10deg) rotateZ(0deg);
+    }
+
+    to {
+        transform: rotateX(12deg) rotateY(-10deg) rotateZ(360deg);
+    }
+}
+
+
+/* =============================================
+   2. 3D GIFT BOX
+============================================= */
+
+.gift-container {
+    perspective: 1000px;
+    perspective-origin: center;
+}
+
+.gift-box {
+    transform-style: preserve-3d;
+    filter: drop-shadow(0 15px 12px rgba(0,0,0,0.18));
+}
+
+/* Main gift body */
+
+.gift-body {
+    background:
+        linear-gradient(
+            90deg,
+            #65101a 0%,
+            #a82030 25%,
+            #941c2a 65%,
+            #5c1019 100%
+        );
+
+    border: 1px solid rgba(255,255,255,0.16);
+
+    box-shadow:
+        inset 5px 0 10px rgba(255,255,255,0.12),
+        inset -8px 0 12px rgba(0,0,0,0.25),
+        0 8px 15px rgba(0,0,0,0.3);
+
+    transform: translateZ(5px);
+}
+
+/* Top face of the gift */
+
+.gift-body::before {
+    content: "";
+    position: absolute;
+    top: -13px;
+    left: 0;
+    width: 100%;
+    height: 13px;
+
+    background: linear-gradient(
+        to bottom,
+        #d94a55,
+        #9e202d
+    );
+
+    transform: skewX(-35deg);
+    transform-origin: bottom left;
+}
+
+/* Right side face */
+
+.gift-body::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -14px;
+    width: 14px;
+    height: 100%;
+
+    background: linear-gradient(
+        to right,
+        #64101b,
+        #3e0b12
+    );
+
+    transform: skewY(-35deg);
+    transform-origin: left top;
+}
+
+/* 3D lid */
+
+.gift-lid {
+    background: linear-gradient(
+        180deg,
+        #d94b57,
+        #a72b38 55%,
+        #721521
+    );
+
+    border-top: 2px solid rgba(255,255,255,0.35);
+
+    box-shadow:
+        0 5px 0 #5e111a,
+        0 9px 15px rgba(0,0,0,0.3),
+        inset 0 3px 6px rgba(255,255,255,0.2);
+
+    transform-style: preserve-3d;
+}
+
+/* Gold ribbon depth */
+
+.ribbon-vertical,
+.ribbon-horizontal {
+    background: linear-gradient(
+        90deg,
+        #a87936,
+        #f1d18b 35%,
+        #d5ad65 70%,
+        #91652c
+    );
+
+    box-shadow:
+        inset 2px 0 3px rgba(255,255,255,0.35),
+        2px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Raised bow */
+
+.bow {
+    filter:
+        drop-shadow(2px 4px 2px rgba(0,0,0,0.3))
+        drop-shadow(0 0 5px rgba(255,220,160,0.2));
+
+    transform: translateZ(20px);
+}
+
+/* Hover depth */
+
+.gift-container:hover .gift-box {
+    transform: translateY(-8px) rotateX(5deg) rotateY(-5deg);
+    filter: drop-shadow(0 22px 15px rgba(0,0,0,0.25));
+}
+
+
+/* =============================================
+   3. 3D PHOTO CARDS
+============================================= */
+
+.memory-grid,
+.christmas-tree {
+    perspective: 1000px;
+}
+
+.memory-card,
+.tree-photo {
+    transform-style: preserve-3d;
+
+    box-shadow:
+        0 5px 0 rgba(90,65,45,0.2),
+        0 12px 20px rgba(0,0,0,0.25);
+}
+
+.memory-card:hover,
+.tree-photo:hover {
+    box-shadow:
+        0 10px 0 rgba(90,65,45,0.12),
+        0 22px 35px rgba(0,0,0,0.35);
+}
+
+
+/* =============================================
+   4. 3D ENVELOPE
+============================================= */
+
+.envelope {
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.envelope-back {
+    background: linear-gradient(
+        135deg,
+        #f3dfc3,
+        #cba17d
+    );
+
+    box-shadow:
+        inset 0 3px 8px rgba(255,255,255,0.4),
+        0 8px 15px rgba(0,0,0,0.2);
+}
+
+.envelope-front {
+    background: linear-gradient(
+        135deg,
+        #d9a48a,
+        #b87662 65%,
+        #92533f
+    );
+
+    filter: drop-shadow(0 -2px 3px rgba(0,0,0,0.1));
+}
+
+.envelope-flap {
+    background: linear-gradient(
+        135deg,
+        #f1d0b1,
+        #d69e81
+    );
+
+    box-shadow:
+        inset 0 -4px 8px rgba(0,0,0,0.1);
+}
+
+.envelope-letter {
+    box-shadow:
+        0 5px 12px rgba(0,0,0,0.2),
+        inset 0 0 12px rgba(150,100,60,0.08);
+}
+
+.envelope-seal {
+    background: radial-gradient(
+        circle at 30% 25%,
+        #c94a50,
+        #8b1824 65%,
+        #4c1018
+    );
+
+    box-shadow:
+        0 4px 0 #4c1018,
+        0 7px 12px rgba(0,0,0,0.35),
+        inset 0 3px 5px rgba(255,255,255,0.25);
+}
+
+
+/* =============================================
+   5. 3D CHRISTMAS ORNAMENTS
+============================================= */
+
+.tree-star {
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.25));
+}
+
+.tree-trunk {
+    background: linear-gradient(
+        90deg,
+        #492116,
+        #9b5732,
+        #65301d
+    );
+
+    box-shadow:
+        inset 4px 0 5px rgba(255,255,255,0.15),
+        0 8px 12px rgba(0,0,0,0.3);
+}
+
+
+/* =============================================
+   6. 3D COUPON TICKETS
+============================================= */
+
+.coupon-card {
+    box-shadow:
+        0 5px 0 #e0c5a5,
+        0 15px 30px rgba(75,35,25,0.2),
+        inset 0 2px 5px rgba(255,255,255,0.6);
+}
+
+.coupon-ticket {
+    box-shadow:
+        0 4px 0 #d9bfa0,
+        0 8px 15px rgba(76,16,24,0.12);
+}
+
+.coupon-ticket:hover {
+    transform: translateY(-5px) rotateX(3deg);
+}
+
+
+/* =============================================
+   7. 3D BUTTONS
+============================================= */
+
+.main-btn,
+.red-btn,
+.envelope-open-btn,
+.coupon-return-btn,
+.return-home-btn {
+    box-shadow:
+        0 4px 0 #4c1018,
+        0 7px 12px rgba(0,0,0,0.2);
+}
+
+.main-btn:active,
+.red-btn:active,
+.envelope-open-btn:active,
+.coupon-return-btn:active,
+.return-home-btn:active {
+    transform: translateY(3px);
+    box-shadow:
+        0 1px 0 #4c1018,
+        0 3px 5px rgba(0,0,0,0.2);
+}
+
+
+/* =============================================
+   8. 3D LETTER CARD
+============================================= */
+
+.letter-card {
+    background: linear-gradient(
+        135deg,
+        #fff8ec,
+        #f0dfc8
+    );
+
+    box-shadow:
+        0 8px 0 #c6a980,
+        0 18px 35px rgba(0,0,0,0.3),
+        inset 0 0 20px rgba(255,255,255,0.5);
+}
+
+
+/* =============================================
+   MOBILE 3D PERFORMANCE
+============================================= */
+
+@media (max-width: 600px) {
+
+    .vinyl-record {
+        transform: rotateX(8deg) rotateY(-5deg);
+    }
+
+    .gift-container:hover .gift-box {
+        transform: translateY(-4px);
+    }
+
+}
+
+/* =====================================
+   FLOATING CHRISTMAS TREE CALLSIGNS
+===================================== */
+
+.christmas-tree {
+    overflow: visible;
+}
+
+/* CALLSIGNS CONTAINER */
+
+.tree-callsigns {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 8;
+}
+
+/* GENERAL STYLE */
+
+.tree-callsigns span {
+    position: absolute;
+    display: inline-block;
+
+    padding: 7px 15px;
+
+    font-family: 'Great Vibes', cursive;
+    font-size: 25px;
+
+    color: #fff4db;
+
+    background: rgba(76, 16, 24, 0.82);
+    border: 1px solid rgba(233, 198, 109, 0.8);
+    border-radius: 30px;
+
+    box-shadow:
+        0 5px 12px rgba(0,0,0,0.2),
+        0 0 12px rgba(233,198,109,0.15);
+
+    white-space: nowrap;
+
+    animation: callsignFloat 4s ease-in-out infinite;
+}
+
+/* INDIVIDUAL POSITIONS */
+
+.call-bub {
+    top: 18%;
+    left: 3%;
+    animation-delay: 0s !important;
+}
+
+.call-chum {
+    top: 30%;
+    right: 2%;
+    animation-delay: 0.7s !important;
+}
+
+.call-baby {
+    top: 43%;
+    left: 1%;
+    animation-delay: 1.2s !important;
+}
+
+.call-love {
+    top: 55%;
+    right: 1%;
+    animation-delay: 0.4s !important;
+}
+
+.call-bebe {
+    top: 68%;
+    left: 3%;
+    animation-delay: 1.5s !important;
+}
+
+.call-tigz {
+    top: 78%;
+    right: 3%;
+    animation-delay: 0.9s !important;
+}
+
+.call-ging {
+    top: 89%;
+    left: 50%;
+    transform: translateX(-50%);
+    animation-delay: 1.8s !important;
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes callsignFloat {
+
+    0%, 100% {
+        translate: 0 0;
+        rotate: -3deg;
+    }
+
+    50% {
+        translate: 0 -13px;
+        rotate: 3deg;
+    }
+
+}
+
+/* SUBTLE GLOW */
+
+.tree-callsigns span {
+    text-shadow: 0 0 8px rgba(255, 232, 180, 0.5);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .tree-callsigns span {
+        font-size: 17px;
+        padding: 5px 9px;
+        border-radius: 20px;
+    }
+
+    .call-bub {
+        left: -8px;
+        top: 20%;
+    }
+
+    .call-chum {
+        right: -8px;
+        top: 32%;
+    }
+
+    .call-baby {
+        left: -8px;
+        top: 45%;
+    }
+
+    .call-love {
+        right: -8px;
+        top: 57%;
+    }
+
+    .call-bebe {
+        left: -8px;
+        top: 70%;
+    }
+
+    .call-tigz {
+        right: -8px;
+        top: 81%;
+    }
+
+    .call-ging {
+        top: 94%;
+        left: 50%;
+    }
+
+}
+
+
+/* =====================================
+   SCATTERED GLOWING CHRISTMAS WISH STARS
+===================================== */
+
+.wish-stars-section {
+    position: relative;
+    padding: 65px 20px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.wish-stars-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    color: #f5d98b;
+    text-shadow: 0 0 15px rgba(255, 215, 120, 0.5);
+    margin-bottom: 10px;
+}
+
+.wish-stars-subtitle {
+    color: var(--cream);
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+/* NATURALLY SCATTERED STAR FIELD */
+
+.wish-stars-container {
+    position: relative;
+    width: min(100%, 850px);
+    height: 330px;
+    margin: 0 auto;
+}
+
+/* INDIVIDUAL STARS */
+
+.wish-star {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    perspective: 900px;
+    z-index: 2;
+}
+
+.wish-star-inner {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(.2,.8,.2,1);
+}
+
+.wish-star.flipped .wish-star-inner {
+    transform: rotateY(180deg);
+}
+
+.wish-star-front,
+.wish-star-back {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.wish-star-front {
+    color: #ffe8a6;
+    font-size: 2.5rem;
+    text-shadow:
+        0 0 5px #fff,
+        0 0 12px #ffdc83,
+        0 0 25px #ffbd4a;
+    animation: scatteredStarShine 2s ease-in-out infinite;
+}
+
+/* READABLE WISH CARD */
+
+.wish-star-back {
+    width: 190px;
+    min-height: 100px;
+    height: auto;
+    left: 50%;
+    top: 50%;
+    inset: auto;
+    padding: 16px;
+    border-radius: 14px;
+    transform: translate(-50%, -50%) rotateY(180deg);
+    background: linear-gradient(145deg, #fff8e9, #ead3a1);
+    color: #4c1018;
+    box-shadow: 0 0 22px rgba(255, 220, 150, 0.45);
+    font-family: 'Playfair Display', serif;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    font-weight: 600;
+    text-align: center;
+    z-index: 5;
+}
+
+/* SCATTERED POSITIONS */
+
+.star-one {
+    top: 12%;
+    left: 12%;
+}
+
+.star-two {
+    top: 35%;
+    left: 31%;
+}
+
+.star-three {
+    top: 5%;
+    left: 53%;
+}
+
+.star-four {
+    top: 45%;
+    left: 72%;
+}
+
+.star-five {
+    top: 68%;
+    left: 17%;
+}
+
+.star-six {
+    top: 75%;
+    left: 48%;
+}
+
+.star-seven {
+    top: 18%;
+    left: 85%;
+}
+
+/* DIFFERENT STAR SIZES AND TIMINGS */
+
+.star-one .wish-star-front {
+    animation-delay: 0s;
+}
+
+.star-two .wish-star-front {
+    font-size: 2rem;
+    animation-delay: 0.7s;
+}
+
+.star-three .wish-star-front {
+    font-size: 3rem;
+    animation-delay: 1.2s;
+}
+
+.star-four .wish-star-front {
+    font-size: 2.2rem;
+    animation-delay: 0.4s;
+}
+
+.star-five .wish-star-front {
+    font-size: 2.7rem;
+    animation-delay: 1.5s;
+}
+
+.star-six .wish-star-front {
+    font-size: 1.9rem;
+    animation-delay: 0.9s;
+}
+
+.star-seven .wish-star-front {
+    font-size: 2.5rem;
+    animation-delay: 1.8s;
+}
+
+@keyframes scatteredStarShine {
+    0%, 100% {
+        opacity: 0.45;
+        transform: scale(0.85) rotate(0deg);
+        filter: brightness(0.9);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.25) rotate(12deg);
+        filter: brightness(1.5);
+    }
+}
+
+.wish-stars-footer {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.7rem;
+    color: #f5d98b;
+    margin-top: 15px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .wish-stars-container {
+        height: 390px;
+    }
+
+    .wish-star {
+        width: 38px;
+        height: 38px;
+    }
+
+    .wish-star-front {
+        font-size: 2rem;
+    }
+
+    .wish-star-back {
+        width: 165px;
+        min-height: 100px;
+        font-size: 0.78rem;
+        padding: 13px;
+    }
+
+    .star-one { top: 8%; left: 8%; }
+    .star-two { top: 29%; left: 37%; }
+    .star-three { top: 5%; left: 75%; }
+    .star-four { top: 48%; left: 75%; }
+    .star-five { top: 72%; left: 10%; }
+    .star-six { top: 82%; left: 45%; }
+    .star-seven { top: 35%; left: 12%; }
+}
+
+/* =====================================
+   SHOOTING STARS - BACKGROUND LAYER
+===================================== */
+
+.starry-sky {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* Keep website content above the sky */
+.shooting-star {
+    pointer-events: none;
+    z-index: 0;
+}
+/* =====================================
+   CHRISTMAS FLOATING MUSIC PLAYER
+===================================== */
+
+.music-player {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 99999;
+}
+
+.music-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+
+    background: rgba(5, 20, 15, 0.9);
+    color: #ffffff;
+
+    border: 1px solid #39ff88;
+    border-radius: 50px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 15px rgba(57, 255, 136, 0.3);
+
+    transition: 0.3s ease;
+}
+
+.music-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px rgba(57, 255, 136, 0.6);
+}
+
+.music-btn span:first-child {
+    color: #39ff88;
+    font-size: 17px;
+}
+
+.music-btn.playing {
+    animation: musicGlow 2s infinite alternate;
+}
+
+@keyframes musicGlow {
+    from {
+        box-shadow: 0 0 10px rgba(57, 255, 136, 0.2);
+    }
+
+    to {
+        box-shadow: 0 0 25px rgba(57, 255, 136, 0.7);
+    }
+}
+/* =====================================
+   CHRISTMAS SECRET PIN INTRO
+===================================== */
+
+#pinIntroOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(circle at top, #183b28, transparent 55%),
+        linear-gradient(135deg, #020b06, #071b10, #020805);
+
+    overflow: hidden;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+    
+}
+
+#pinIntroOverlay::before,
+#pinIntroOverlay::after {
+    content: "✦ ❄ ✧ ❄ ✦";
+    position: absolute;
+    color: rgba(255, 215, 100, 0.35);
+    font-size: 25px;
+    letter-spacing: 25px;
+    animation: pinSparkle 5s ease-in-out infinite alternate;
+}
+
+#pinIntroOverlay::before {
+    top: 8%;
+    left: 5%;
+}
+
+#pinIntroOverlay::after {
+    bottom: 8%;
+    right: 5%;
+}
+
+.pin-card {
+    width: 100%;
+    max-width: 390px;
+
+    padding: 28px 25px;
+
+    text-align: center;
+
+    background: linear-gradient(145deg, #102b1b, #07170e);
+
+    border: 1px solid rgba(255, 215, 120, 0.55);
+    border-radius: 28px;
+
+    box-shadow:
+        0 0 25px rgba(25, 255, 120, 0.12),
+        0 0 50px rgba(255, 190, 60, 0.10),
+        inset 0 0 25px rgba(255, 255, 255, 0.025);
+
+    position: relative;
+    z-index: 2;
+
+    animation: pinCardEntrance 1s ease both;
+}
+
+.pin-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #e8c96c;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.pin-decoration {
+    margin-top: 20px;
+    color: #f6d77b;
+    font-size: 22px;
+    letter-spacing: 12px;
+
+    animation: pinSparkle 2s infinite alternate;
+}
+
+.pin-card h1 {
+    margin: 15px 0 8px;
+
+    color: #f5d77c;
+    font-family: "Cinzel", serif;
+    font-size: clamp(25px, 6vw, 34px);
+    letter-spacing: 2px;
+
+    text-shadow: 0 0 15px rgba(255, 215, 100, 0.4);
+}
+
+.pin-subtitle {
+    color: #c2d5c6;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.pin-lock {
+    margin: 18px 0;
+    font-size: 43px;
+
+    filter: drop-shadow(0 0 12px rgba(255, 215, 100, 0.5));
+
+    animation: pinLockFloat 2.5s ease-in-out infinite;
+}
+
+.pin-card h3 {
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
+/* SIX PIN INDICATORS */
+
+.pin-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    margin: 18px 0;
+}
+
+.pin-indicators span {
+    width: 13px;
+    height: 13px;
+
+    border-radius: 50%;
+    border: 2px solid #d7bd70;
+
+    background: transparent;
+
+    transition: 0.25s ease;
+}
+
+.pin-indicators span.filled {
+    background: #f5d77c;
+
+    box-shadow:
+        0 0 8px #f5d77c,
+        0 0 18px #e8b94e;
+
+    transform: scale(1.2);
+}
+
+/* KEYPAD */
+
+.pin-keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+
+    margin: 24px auto 20px;
+    max-width: 270px;
+}
+
+.pin-key {
+    width: 68px;
+    height: 68px;
+
+    justify-self: center;
+
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.55);
+
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background: radial-gradient(
+        circle at 30% 25%,
+        #ffffff 0%,
+        #6dffae 5%,
+        #119b55 42%,
+        #07502c 100%
+    );
+
+    box-shadow:
+        0 6px 0 #04351e,
+        0 9px 15px rgba(0, 0, 0, 0.4),
+        inset 0 3px 8px rgba(255, 255, 255, 0.45);
+
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.pin-key:nth-child(3n + 2) {
+    background: radial-gradient(
+        circle at 30% 25%,
+        #ffffff 0%,
+        #ff9c9c 5%,
+        #d62935 42%,
+        #740b16 100%
+    );
+
+    box-shadow:
+        0 6px 0 #4c0710,
+        0 9px 15px rgba(0, 0, 0, 0.4),
+        inset 0 3px 8px rgba(255, 255, 255, 0.45);
+}
+
+.pin-key:active {
+    transform: translateY(5px) scale(0.94);
+    box-shadow: 0 1px 0 #04351e;
+}
+
+.pin-special {
+    background: radial-gradient(
+        circle at 30% 25%,
+        #fff4c6,
+        #e5b83e 45%,
+        #8c5d08
+    );
+
+    color: #382506;
+
+    box-shadow:
+        0 6px 0 #684509,
+        0 9px 15px rgba(0, 0, 0, 0.4),
+        inset 0 3px 8px rgba(255, 255, 255, 0.6);
+}
+
+/* MESSAGE */
+
+#pinMessage {
+    min-height: 20px;
+
+    color: #e7c86c;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+
+    transition: 0.3s ease;
+}
+
+#pinMessage.error {
+    color: #ff7777;
+    animation: pinShake 0.4s ease;
+}
+
+#pinMessage.success {
+    color: #8cffb5;
+}
+
+.pin-footer {
+    margin-top: 20px;
+
+    color: #9eb6a3;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+/* ANIMATIONS */
+
+@keyframes pinCardEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes pinLockFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+@keyframes pinSparkle {
+    from {
+        opacity: 0.35;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+}
+
+@keyframes pinShake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    50% { transform: translateX(6px); }
+    75% { transform: translateX(-4px); }
+}
+
+/* SUCCESS TRANSITION */
+
+#pinIntroOverlay.pin-unlocked {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 380px) {
+    .pin-card {
+        padding: 23px 15px;
+    }
+
+    .pin-key {
+        width: 60px;
+        height: 60px;
+    }
+
+    .pin-keypad {
+        gap: 10px;
+    }
+
+    .pin-indicators {
+        gap: 10px;
+    }
+}
+body.pin-locked {
+    overflow: hidden;
+}
+
+body.pin-locked #memeIntroOverlay,
+body.pin-locked #envelopeOverlay {
+    visibility: hidden;
+    pointer-events: none;
+}

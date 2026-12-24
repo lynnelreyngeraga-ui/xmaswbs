@@ -1,0 +1,694 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Christmas Surprise For You</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="padsheet.css">
+</head>
+<body>
+    <!-- =====================================
+     CHRISTMAS SECRET PIN INTRO
+===================================== -->
+
+<div id="pinIntroOverlay">
+
+    <div class="pin-card">
+
+        <div class="pin-top">
+            <span>✦ TOP SECRET ✦</span>
+            <span>🎄</span>
+        </div>
+
+        <div class="pin-decoration">❄ ✨ ❄</div>
+
+        <h1>UNLOCK THE MAGIC</h1>
+
+        <p class="pin-subtitle">
+            A special Christmas surprise is waiting for you...
+        </p>
+
+        <div class="pin-lock">🔐</div>
+
+        <h3>ENTER YOUR SECRET PIN</h3>
+
+        <!-- PIN INDICATORS -->
+        <div class="pin-indicators" id="pinIndicators">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <p id="pinMessage">✦ ONLY SOMEONE SPECIAL KNOWS THE CODE ✦</p>
+
+        <!-- NUMBER KEYPAD -->
+        <div class="pin-keypad">
+
+            <button class="pin-key" data-number="1">1</button>
+            <button class="pin-key" data-number="2">2</button>
+            <button class="pin-key" data-number="3">3</button>
+
+            <button class="pin-key" data-number="4">4</button>
+            <button class="pin-key" data-number="5">5</button>
+            <button class="pin-key" data-number="6">6</button>
+
+            <button class="pin-key" data-number="7">7</button>
+            <button class="pin-key" data-number="8">8</button>
+            <button class="pin-key" data-number="9">9</button>
+
+            <button class="pin-key pin-special" id="pinClear">C</button>
+            <button class="pin-key" data-number="0">0</button>
+            <button class="pin-key pin-special" id="pinDelete">⌫</button>
+
+        </div>
+
+        <div class="pin-footer">
+            ❄ MADE WITH LOVE THIS CHRISTMAS ❄
+        </div>
+
+    </div>
+
+    <div class="pin-snow">❄</div>
+
+</div>
+
+    <!-- =====================================
+     FUNNY CHRISTMAS MEME INTRO
+===================================== -->
+
+<div class="meme-intro-overlay" id="memeIntroOverlay">
+
+    <div class="meme-intro-card">
+
+        <p class="meme-top-label"> SPECIAL DELIVERY </p>
+
+        <!-- OPENING SCREEN -->
+        <div class="meme-screen active" id="memeOpening">
+
+            <img
+                src="images/dino-opening.jpe"
+                alt="Funny opening meme"
+                class="meme-gif"
+            >
+
+            <h1>HOHOHO! 🎅</h1>
+
+            <p class="meme-question">
+                Someone has a gift for u!
+                <br>
+                Wanna see what's inside?
+            </p>
+
+            <div class="meme-buttons">
+                <button id="memeYes">YES! 🎁</button>
+                <button id="memeNo">NO. 🙄</button>
+            </div>
+
+        </div>
+
+        <!-- YES SCREEN -->
+        <div class="meme-screen" id="memeYesScreen">
+
+            <img
+                src="images/tiger-yes.jpe"
+                alt="Funny laughing meme"
+                class="meme-gif"
+            >
+
+            <h2>HAHAHAHA! 😭</h2>
+
+            <p class="meme-question">
+                HEHE, Kahit NO piliin mo,
+                you don't have a choice mwheheh!
+            </p>
+
+            <button class="meme-continue" id="memeYesContinue">
+                FINE, LET'S GO! →
+            </button>
+
+        </div>
+
+        <!-- NO SCREEN -->
+        <div class="meme-screen" id="memeNoScreen">
+
+            <img
+                src="images/turtle-no.jpe"
+                alt="Funny confused reaction meme"
+                class="meme-gif"
+            >
+
+            <h2>WAIT... WHAT?! 😭</h2>
+
+            <p class="meme-question">
+                AYAW MO BA BUSSEENGG?!!
+            </p>
+
+            <div class="meme-buttons">
+                <button id="memeNoYes">OKAY, YES! 😭</button>
+                <button id="memeStillNo">STILL NO. 💀</button>
+            </div>
+
+        </div>
+
+        <!-- FINAL SCREEN -->
+        <div class="meme-screen" id="memeFinalScreen">
+
+            <img
+                src="images/shark-final.jpe"
+                alt="Funny laughing meme"
+                class="meme-gif"
+            >
+
+            <h2>HEHEHE! 😈</h2>
+
+            <p class="meme-question" id="memeFinalMessage">
+                SORRY BUT YOU DON'T HAVE A CHOICE HEHE!
+            </p>
+
+            <button class="meme-continue" id="memeFinish">
+                OPEN MO NA NGANII...
+            </button>
+
+        </div>
+
+        <p class="meme-footer">
+            MADE WITH A LITTLE CHAOS AND LOVE ♡
+        </p>
+
+    </div>
+
+</div>
+
+    <!-- CHRISTMAS ENVELOPE INTRO -->
+    <div class="envelope-overlay" id="envelopeOverlay">
+        <div class="envelope-intro">
+
+            <p class="envelope-top-text">A LITTLE CHRISTMAS SURPRISE</p>
+
+            <h1 class="envelope-heading">
+                You've Got a
+                <span>Special Letter!</span>
+            </h1>
+
+            <p class="envelope-description">
+                Someone prepared something special for you.
+            </p>
+
+            <div class="envelope" id="christmasEnvelope">
+
+                <div class="envelope-letter">
+                    <span>To Someone Special ♡</span>
+                    <p>Open me...</p>
+                </div>
+
+                <div class="envelope-back"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-front"></div>
+
+                <div class="envelope-seal">♡</div>
+
+            </div>
+
+            <button class="envelope-open-btn" id="openEnvelope">
+                OPEN YOUR LETTER ♡
+            </button>
+
+            <p class="envelope-footer">
+                Made with love, just for you.
+            </p>
+
+        </div>
+    </div>
+
+    <!-- ANIMATED CHRISTMAS BACKGROUND -->
+    <div class="christmas-background"></div>
+    <canvas id="snow-canvas"></canvas>
+
+    <div class="floating-decorations">
+        <span>❄</span>
+        <span>✦</span>
+        <span>❅</span>
+        <span>✧</span>
+        <span>❄</span>
+        <span>✦</span>
+    </div>
+
+    <div class="snow" id="snow"></div>
+
+    <!-- NAVIGATION -->
+    <nav>
+      
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#gift">Gift</a>
+            <a href="#memories">Memories</a>
+            <a href="#letter">Letter</a>
+        </div>
+    </nav>
+
+    <!-- SECTION 1: HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="small-title">A SPECIAL CHRISTMAS GIFT</p>
+
+            <h1>
+                A Little Christmas
+                <span>Surprise For You</span>
+            </h1>
+
+            <p class="hero-description">
+             Next Time na yung isa ko pang gift!
+            </p>
+
+            <a href="#gift" class="main-btn">OPEN YOUR SURPRISE ♡</a>
+        </div>
+
+        <div class="hero-santa">🎅🏻</div>
+        <div class="hero-decoration">❄</div>
+    </section>
+
+   <!-- SECTION 3: GIFT -->
+<section class="gift-section" id="gift">
+    <p class="small-title">SOMETHING JUST FOR YOU</p>
+    <h2>A Little Gift For You</h2>
+    <p>Tap the gift to see what's inside.</p>
+
+    <div class="gift-container" onclick="openGift()">
+        <div class="gift-box" id="giftBox">
+            <div class="gift-lid"></div>
+            <div class="gift-body">
+                <div class="ribbon-vertical"></div>
+                <div class="ribbon-horizontal"></div>
+            </div>
+            <div class="bow">🎀</div>
+        </div>
+    </div>
+
+    <div id="gift-message" class="gift-message">
+        <h3>A gift from me to you ♡</h3>
+        <p>
+            The best part of this Christmas is having
+            someone like you to appreciate.
+        </p>
+    </div>
+</section>
+
+<!-- CHRISTMAS COUPONS -->
+<section class="coupon-section" id="christmasCoupons" hidden>
+
+    <div class="coupon-card">
+
+        <div class="coupon-heading">
+            <h2>Christmas Coupons</h2>
+            <p>SCREENSHOT AND SEND TO MESSAGE TO REDEEM</p>
+        </div>
+
+        <!-- COUPON 1 -->
+        <div class="coupon-ticket">
+            <div class="coupon-barcode">
+                <div class="barcode-lines"></div>
+                <span>CHRISTMAS SPECIAL</span>
+            </div>
+
+            <div class="coupon-details">
+                <div class="coupon-heart">♡</div>
+                <h3>Free Hug</h3>
+                <p>unlimited-in-love Christmas hug! Js a little hug to make your day extra special.</p>
+                <span class="coupon-validity">valid anytime with no expiry</span>
+            </div>
+        </div>
+
+        <!-- COUPON 2 -->
+        <div class="coupon-ticket">
+            <div class="coupon-barcode">
+                <div class="barcode-lines"></div>
+                <span>CHRISTMAS SPECIAL</span>
+            </div>
+
+            <div class="coupon-details">
+                <div class="coupon-heart">♡</div>
+                <h3>Infinite Love</h3>
+                <p>Unlimited supply of love, affection, care, and sweet reminders of how special you are bub.</p>
+                <span class="coupon-validity">valid anytime with no expiry</span>
+            </div>
+        </div>
+
+        <!-- COUPON 3 -->
+        <div class="coupon-ticket">
+            <div class="coupon-barcode">
+                <div class="barcode-lines"></div>
+                <span>CHRISTMAS SPECIAL</span>
+            </div>
+
+            <div class="coupon-details">
+                <div class="coupon-heart">♡</div>
+                <h3>Samgyupsal Date</h3>
+                <p>Your crave, my treat bebe!</p>
+                <span class="coupon-validity">valid anytime with no expiry</span>
+            </div>
+        </div>
+
+        <button class="coupon-return-btn" onclick="returnHome()">
+            RETURN HOME
+        </button>
+
+    </div>
+
+</section>
+
+    <!-- CHRISTMAS TREE PHOTO COLLAGE -->
+    <section class="memories-section" id="memories">
+
+        <p class="small-title">OUR LITTLE WORLD</p>
+        <h2 class="script">Our Memories Together</h2>
+        <p class="section-description">
+            Every picture holds a little piece of us.
+        </p>
+
+       <div class="christmas-tree">
+
+    <div class="tree-star">★</div>
+
+    <!-- FLOATING LOVE CALLSIGNS -->
+    <div class="tree-callsigns">
+        <span class="call-bub">Bub ♡</span>
+        <span class="call-chum">Chum ✦</span>
+        <span class="call-baby">Baby ♡</span>
+        <span class="call-love">Love ✧</span>
+        <span class="call-bebe">Bebe ♡</span>
+        <span class="call-tigz">Tigz ✦</span>
+        <span class="call-ging">Ging ♡</span>
+    </div>
+
+            <div class="photo-row row-one">
+                <div class="tree-photo">
+                    <img src="images/4x.jpe" alt="Our memory">
+                </div>
+            </div>
+
+            <div class="photo-row row-two">
+                <div class="tree-photo">
+                    <img src="images/2x.jpe" alt="Our memory">
+                </div>
+                <div class="tree-photo">
+                    <img src="images/3x.jpe" alt="Our memory">
+                </div>
+            </div>
+
+            <div class="photo-row row-three">
+                <div class="tree-photo">
+                    <img src="images/4x.jpe" alt="Our memory">
+                </div>
+                <div class="tree-photo">
+                    <img src="images/5x.jpe" alt="Our memory">
+                </div>
+                <div class="tree-photo">
+                    <img src="images/6x.jpe" alt="Our memory">
+                </div>
+            </div>
+
+            <div class="photo-row row-four">
+                <div class="tree-photo">
+                    <img src="images/7x.jpe" alt="Our memory">
+                </div>
+                <div class="tree-photo">
+                    <img src="images/8x.jpe" alt="Our memory">
+                </div>
+            </div>
+
+            <div class="tree-trunk"></div>
+
+            <p class="tree-caption">
+                Christmas is better with you ♡
+            </p>
+
+        </div>
+
+
+<!-- SCATTERED CHRISTMAS WISH STARS -->
+<div class="wish-stars-section">
+
+    <h2 class="wish-stars-title">A Sky Full of Wishes ✨</h2>
+    <p class="wish-stars-subtitle">
+        Pick a shining star and discover a little wish.
+    </p>
+
+    <div class="wish-stars-container">
+
+        <button class="wish-star star-one" type="button">
+            <span class="wish-star-inner">
+                <span class="wish-star-front">✦</span>
+                <span class="wish-star-back">
+                    Mabawasan na ang pagiging maldita mo kahit 1%. Progress is progress. ♡
+                </span>
+            </span>
+        </button>
+
+        <button class="wish-star star-two" type="button">
+            <span class="wish-star-inner">
+                <span class="wish-star-front">✧</span>
+                <span class="wish-star-back">
+                    Sana humaba pa patience mo, especially sakinnn
+                </span>
+            </span>
+        </button>
+
+        <button class="wish-star star-three" type="button">
+            <span class="wish-star-inner">
+                <span class="wish-star-front">★</span>
+                <span class="wish-star-back">
+                    You deserve all the beautiful things in life.
+                </span>
+            </span>
+        </button>
+
+        <button class="wish-star star-four" type="button">
+            <span class="wish-star-inner">
+                <span class="wish-star-front">✦</span>
+                <span class="wish-star-back">
+                    Less tampo, more lambing this coming year. ♡
+                </span>
+            </span>
+        </button>
+
+        <button class="wish-star star-five" type="button">
+            <span class="wish-star-inner">
+                <span class="wish-star-front">✧</span>
+                <span class="wish-star-back">
+                    I wish you endless love, peace, and laughter.
+                </span>
+            </span>
+        </button>
+
+        <button class="wish-star star-six" type="button">
+            <span class="wish-star-inner">
+                <span class="wish-star-front">★</span>
+                <span class="wish-star-back">
+                    Christmas season, be an angel kahit minsan love.
+                </span>
+            </span>
+        </button>
+
+        <button class="wish-star star-seven" type="button">
+            <span class="wish-star-inner">
+                <span class="wish-star-front">✦</span>
+                <span class="wish-star-back">
+                    Sana lagi kang busog para walang angry mode.
+                </span>
+            </span>
+        </button>
+
+    </div>
+
+    <p class="wish-stars-footer">
+        Every star holds a wish for you. ♡
+    </p>
+
+</div>
+
+    </section>
+
+    <!-- SECTION 5: LETTER -->
+    <section class="letter-section" id="letter">
+
+        <div class="letter-card">
+            <div class="letter-decoration">✦ ❄ ✦</div>
+
+            <p class="script">Merry Christmas, Chum!</p>
+            
+
+            <div class="letter-content">
+                <p>Ayoo, baby! ❤️</p>
+
+                <p>
+                    I just want to take this moment to remind you how grateful I am 
+                    to have you in my life. You became one of the loudest parts of my life,
+                     and honestly, I wouldn't have it any other way. 
+                     You brought so much happiness, excitement, and meaning into my everyday life.
+                     Hindi ko man lagi nasasabi but sobrang thankful ako sayo.
+                </p>
+
+                <p>
+                   Mahal kita, kahit lagi tayong nag-aaway, kahit minsan hindi tayo nagkakaintindihan,
+                    and even during the days when things aren't as easy as we want them to be. 
+                    Ik we’re not perfect, abu pa atong need matutunan sa isa't isa, pero sana 
+                    kahit ilang beses pa magkamisunderstandings, 
+                   di natin makalimutan if bakit moko mahal at bakit din kita mahal.
+                </p>
+
+                <p>
+                   Thank you for being part of my days, for the little things you do, for the laughter,
+                    the memories, and even the challenges that help us grow. 
+                    You have no idea how much your presence means to me.
+                     Sa lahat ng nangyari this year,  I'm genuinely happy that I got to experience all these things with you.
+                </p>
+
+                <p>
+                   This Christmas, I don't wish for a perfect relationship.
+                    I just wish for us to keep growing, understanding, 
+                   and choosing each other even when things get difficult.
+                </p>
+
+                 <p>
+                   Please never doubt how much you mean to me. 
+                   Kahit minsan makulit ako, stubborn, or mabudlay intindihon. 
+                   I hope you know that my love for you is genuine.
+                </p>
+                 <p>
+                   Merry Christmas, Love! Thank you for making my world a little louder,
+                    brighter, and happier. I love you, through the good days and the not-so-good ones.
+                    Always remember na MAHAL KITA PALAGI BABY:3
+                </p>
+
+                <p class="letter-signature">
+                    With love, ♡<br>
+                    Reiiin.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+ 
+
+<!-- SECTION 6: OUR CHRISTMAS SONG -->
+<section class="music-section" id="soundtrack">
+
+    <div class="christmas-song-card">
+
+        <!-- HEADING -->
+        <div class="song-heading">
+            <h2>Our Christmas Song</h2>
+            <p>THIS SONG REMINDS ME OF US THIS SEASON</p>
+        </div>
+
+        <!-- CLICKABLE YOUTUBE COVER -->
+        <a
+            class="song-video"
+            href="https://www.youtube.com/watch?v=CQNCYi5wqNA"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Watch our Christmas song on YouTube"
+        >
+            <img
+                src="https://img.youtube.com/vi/CQNCYi5wqNA/hqdefault.jpg"
+                alt="Our Christmas Song YouTube thumbnail"
+            >
+
+            <div class="youtube-play">
+                ▶
+            </div>
+        </a>
+
+        <!-- VINYL AND PERSONAL MESSAGE -->
+        <div class="song-message-panel">
+
+            <div class="vinyl-container">
+
+                <div class="vinyl-record">
+                    <div class="vinyl-center">
+                        ♡
+                    </div>
+                </div>
+
+                <div class="vinyl-arm"></div>
+
+            </div>
+
+            <div class="song-message">
+
+                <p>
+                   I picked this song because it reminds me of us, especially during 
+                   the time when we were just starting our relationship.
+                    It brings back those little moments, the excitement, the sweetness, 
+                    and all the feelings we had while getting to know each other more. 
+                  
+                </p>
+
+                <p>
+                    This song will always have a special place in my heart because, in a way, 
+                    it tells a part of our story.
+                    I'm dedicating this to us and to everything we've shared since the beginning. ♡
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- RETURN HOME -->
+        <a href="#home" class="return-home-btn">
+            RETURN HOME
+        </a>
+
+    </div>
+
+</section>
+
+
+    <!-- SECTION 7: FINAL -->
+    <section class="final-section">
+        <div class="final-content">
+
+            <p class="script">One Last Thing...</p>
+            <h1>Merry Christmas, Love!</h1>
+
+            <p>
+                May your Christmas be as wonderful
+                as the happiness you bring.
+            </p>
+
+            <div class="final-decoration">🎄 🎁 ❄ 🎅🏻</div>
+
+            <button class="red-btn" onclick="finalSurprise()">
+                CLICK FOR ONE LAST SURPRISE
+            </button>
+
+            <p id="final-message"></p>
+
+        </div>
+    </section>
+
+
+    <script src="sscript.js"></script>
+   
+
+    <!-- CHRISTMAS BACKGROUND MUSIC -->
+<div class="music-player">
+  <audio id="bgMusic" src="music/balisongins.mp3" loop preload="auto"></audio>
+
+    <button id="musicToggle" class="music-btn">
+        <span id="musicIcon">▶</span>
+        <span id="musicText">Play Music</span>
+    </button>
+</div>
+</body>
+</html>
